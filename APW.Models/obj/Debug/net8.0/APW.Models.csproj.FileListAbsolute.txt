@@ -1,0 +1,11 @@
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\bin\Debug\net8.0\APW.Models.deps.json
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\bin\Debug\net8.0\APW.Models.dll
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\bin\Debug\net8.0\APW.Models.pdb
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\obj\Debug\net8.0\APW.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\obj\Debug\net8.0\APW.Models.AssemblyInfoInputs.cache
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\obj\Debug\net8.0\APW.Models.AssemblyInfo.cs
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\obj\Debug\net8.0\APW.Models.csproj.CoreCompileInputs.cache
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\obj\Debug\net8.0\APW.Models.dll
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\obj\Debug\net8.0\refint\APW.Models.dll
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\obj\Debug\net8.0\APW.Models.pdb
+C:\Users\Maria y Roberto\source\repos\APW\APW.Models\obj\Debug\net8.0\ref\APW.Models.dll

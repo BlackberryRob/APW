@@ -1,0 +1,106 @@
+﻿@model IEnumerable<ProductViewModel>
+@{
+    ViewData["Title"] = "Product Page";
+}
+
+<style>
+    /* Filtros de par e impar */
+    .price-odd {
+        color: red;
+    }
+
+    .price-even {
+        color: blue;
+    }
+
+    /* Filtros del switch */
+    .id-1-10 {
+        color: green;
+    }
+
+    .id-11-20 {
+        color: purple;
+    }
+
+    .id-21-30 {
+        color: orange;
+    }
+
+    .product-item {
+        margin-bottom: 16px;
+    }
+</style>
+
+@functions {
+    // Filtros 1 y 4 If dentro de funcion: Impar/Par usando la parte entera del decimal (ej: 101.99 => 101)
+    public string GetPriceClass(decimal price)
+    {
+        int entero = (int)decimal.Truncate(price);
+
+        if (entero % 2 != 0)
+        {
+            return "price-odd";
+        }
+        else
+        {
+            return "price-even";
+        }
+    }
+}
+
+<div class="text-center">
+    @foreach (var product in Model)
+    {
+        <div class="product-item">
+
+            <!-- Filtro 2 Switch dentro de la vista: Rangos de Id -->
+            @switch (product.Id)
+            {
+                case int id when id >= 1 && id <= 10:
+                    <h2 class="id-1-10">@product.Id - @product.Name</h2>
+                    break;
+
+                case int id when id >= 11 && id <= 20:
+                    <h2 class="id-11-20">@product.Id - @product.Name</h2>
+                    break;
+
+                case int id when id >= 21 && id <= 30:
+                    <h2 class="id-21-30">@product.Id - @product.Name</h2>
+                    break;
+
+                default:
+                    <h2>@product.Id - @product.Name</h2>
+                    break;
+            }
+
+            <!-- Filtro 3 While dentro de la vista: Par/Impar del ID -->
+            @{
+                int i = 0;
+                while (i < product.Id)
+                {
+                    i++;
+                }
+
+                string idParImpar = (i % 2 == 0) ? "ID par" : "ID impar";
+            }
+
+            <p>@idParImpar</p>
+
+            <p class="@GetPriceClass(product.Price)">
+                Price: @product.Price.ToString("C")
+            </p>
+
+        </div>
+    }
+</div>
+
+<!-- 
+La pagina originalmente sin filtros solo tenia el foreach
+    foreach (var product in Model)
+    {
+        <div class="product-item">
+            <h2>product.Id - product.Name</h2>
+            <p>Price: product.Price.ToString("C")</p>
+        </div>
+    }
+-->
